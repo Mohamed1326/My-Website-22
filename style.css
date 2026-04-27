@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Navbar */
+header {
+    background-color: #0056d2;
+    padding: 15px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+/* Hero */
+.hero {
+    background-color: #0056d2;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+/* Main */
+main {
+    flex: 1;
+    padding: 40px;
+}
+
+/* Courses */
+.courses {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.course {
+    background: white;
+    padding: 15px;
+    width: 250px;
+    border-radius: 8px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+.course img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* About sections */
+.section {
+    background: white;
+    padding: 20px;
+    margin: 20px auto;
+    width: 70%;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+/* Login */
+.form-container {
+    width: 300px;
+    margin: auto;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #0056d2;
+    color: white;
+    border: none;
+}
+
+/* Footer */
+footer {
+    background-color: #0056d2;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
